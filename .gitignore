@@ -1,0 +1,12 @@
+# OS Files
+.DS_Store
+Thumb.db
+
+# Dependency directories
+node_modules
+
+# Build Output
+ __pycache__/
+
+# Virtual env
+env/
